@@ -16,7 +16,8 @@ which goes from a 116 to a 122 BPM song on the emulator alone.
 
 ## Run it
 
-You need [Bun](https://bun.sh). It runs on macOS and on Linux, including a 64-bit Raspberry Pi.
+You need [Bun](https://bun.sh). It is tested on arm64 Linux, and should run on a 64-bit
+Raspberry Pi and on macOS, which its MIDI library supports, but neither has been tried yet.
 
 ```sh
 bun install
