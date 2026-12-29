@@ -246,7 +246,7 @@ function drawKnob(spec: KnobSpec): void {
   let drag: { pointer: number; from: number; value: number } | null = null;
   const along = (event: PointerEvent) => {
     const at = toPanel(event);
-    return spec.kind === "horizontal" ? at.x : spec.kind === "vertical" ? at.y : -at.y;
+    return spec.kind === "horizontal" ? at.x : -at.y;
   };
   // Faders follow the finger, knobs need a longer pull for a full turn.
   const travel = spec.kind === "knob" ? 220 : 2 * r;
@@ -266,8 +266,7 @@ function drawKnob(spec: KnobSpec): void {
   group.addEventListener("dblclick", () => setKnob(spec.id, CENTER));
   group.addEventListener("wheel", (event) => {
     event.preventDefault();
-    const up = spec.kind === "vertical" ? 1 : -1;
-    nudgeKnob(spec.id, Math.sign(event.deltaY || event.deltaX) * up * 0.01);
+    nudgeKnob(spec.id, -Math.sign(event.deltaY || event.deltaX) * 0.01);
   }, { passive: false });
   group.addEventListener("keydown", (event) => {
     const steps: Record<string, number> = {
@@ -435,7 +434,7 @@ function renderKnob(id: KnobId, value: number): void {
   const offset = (position - 0.5) * 2 * spec.r;
   moving.setAttribute("transform",
     spec.kind === "knob" ? `rotate(${-140 + position * 280} ${spec.x} ${spec.y})`
-    : spec.kind === "vertical" ? `translate(0 ${offset})`
+    : spec.kind === "vertical" ? `translate(0 ${-offset})`
     : `translate(${offset} 0)`);
   group.setAttribute("aria-valuenow", String(value));
 }
@@ -471,11 +470,18 @@ const LOG_LINES = 200;
 function appendLog(entries: LogEntry[]): void {
   const atEnd = logList.scrollTop + logList.clientHeight >= logList.scrollHeight - 8;
   for (const entry of entries.slice(-LOG_LINES)) {
-    const line = document.createElement("li");
+    // Moving controls and the pulsing base would flush everything else out, so
+    // they keep updating the line they already have, if it is a recent one.
+    const streams = (entry.bytes[0]! & 0xf0) === 0xb0 || entry.name.endsWith("base light");
+    const key = `${entry.dir} ${entry.name}`;
+    const recent = streams ? [...logList.children].slice(-8) : [];
+    const line = (recent.find((li) => (li as HTMLElement).dataset.stream === key) as HTMLElement | undefined)
+      ?? document.createElement("li");
     line.className = entry.dir;
+    if (streams) line.dataset.stream = key;
     const hex = entry.bytes.map((byte) => byte.toString(16).padStart(2, "0").toUpperCase()).join(" ");
     line.textContent = `${entry.dir === "out" ? "→ host" : "← host"}  ${hex.padEnd(8)}  ${entry.name}`;
-    logList.append(line);
+    if (!line.isConnected) logList.append(line);
   }
   while (logList.childElementCount > LOG_LINES) logList.firstElementChild!.remove();
   if (atEnd) logList.scrollTop = logList.scrollHeight;

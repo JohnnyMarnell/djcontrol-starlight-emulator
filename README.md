@@ -8,6 +8,12 @@ software lights up on the controller lights up on the panel.
 
 ![The panel](docs/gui.png)
 
+Here it is with Mixxx, both on one screen. Watch
+[the mix this is from](https://johnnymarnell--j5-media-web.us-east.modal.run/v/djcontrol-starlight-emulator/2026-12-29/first-mix-v01-3cb7b4dee00d/),
+which goes from a 116 to a 122 BPM song on the emulator alone.
+
+![Mixxx above, the emulator below](docs/with-mixxx.png)
+
 ## Run it
 
 You need [Bun](https://bun.sh). It runs on macOS and on Linux, including a 64-bit Raspberry Pi.
@@ -54,6 +60,17 @@ banks, blinking modes, the BASS/FILTER switch) is in one tested place.
 | [docs/layout.md](docs/layout.md) | The panel, control by control |
 | [docs/reference](docs/reference/README.md) | Hercules' manuals and photos |
 | [docs/video-text.md](docs/video-text.md) | Captions and light behaviour from a video of the unit with Mixxx on a Raspberry Pi |
+
+## Mixing by script
+
+`scripts/demo` recorded that video, and shows how to test against the real Mixxx without a screen, a
+sound card or a controller: a virtual display, a dummy JACK server, and a real mouse pointer on the panel.
+It needs the [Mixxx fork](https://github.com/JohnnyMarnell/mixxx/tree/main/docs/fork) with its remote
+control, which it uses to load the songs and to check that the mix really happened.
+
+```sh
+sg audio -c 'bun scripts/demo/record.ts ~/src/mixxx song1.m4a song2.m4a out.mp4'
+```
 
 ## Tests
 

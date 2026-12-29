@@ -8,7 +8,6 @@
  */
 import { copyFileSync } from "node:fs";
 import { basename, extname, join } from "node:path";
-import { tmpdir } from "node:os";
 import { Hands } from "./hands.ts";
 import { SCREEN, mixxx, startRig, until, type MixxxState } from "./rig.ts";
 
@@ -21,7 +20,7 @@ if (!mixxxRoot || !song1 || !song2 || !out) {
 /** Seconds into each file, on the first beat of a phrase. */
 const PLAN = { start1: 84.5, start2: 24.9, deck2In: 109.4, bassSwap: 117.6, breakdown: 125.9 };
 
-const rig = await startRig({ mixxxRoot, workDir: join(tmpdir(), "starlight-demo") });
+const rig = await startRig({ mixxxRoot, workDir: `${out}.work` });
 const { page, run, spawn, emulator, workDir } = rig;
 const samples: ({ t: number } & MixxxState)[] = [];
 let sampler: ReturnType<typeof setInterval> | undefined;
@@ -43,6 +42,7 @@ try {
       return track && file_bpm > 0;
     }, 180);
     await mixxx.set(group, "quantize", 1);
+    await mixxx.set(group, "keylock", 1); // both songs are in D, and stay there
     const { duration } = (await mixxx.state()).decks[deck - 1]!;
     await mixxx.set(group, "playposition", (deck === 1 ? PLAN.start1 : PLAN.start2) / duration);
     await Bun.sleep(500);
@@ -51,7 +51,7 @@ try {
       await mixxx.set(group, key, 0);
     }
   }
-  console.log("loaded", (await mixxx.state()).decks.map((d) => `${d.track!.title || basename(song1)} ${d.file_bpm}`));
+  console.log("loaded", (await mixxx.state()).decks.slice(0, 2).map((d) => `${d.track!.title} ${d.file_bpm}`));
   // The controller tells Mixxx its positions, so the crossfader starts where the emulator has it.
   emulator.device.setKnob("crossfader", 0);
   await hands.dressPage();
@@ -106,8 +106,10 @@ try {
   await hands.drag("bassFilter2", 0, 1.6);
   await Bun.sleep(800);
   await hands.caption(`SYNC: deck 2 slows down from ${bpm(two.file_bpm)} to ${bpm(one.bpm)} BPM`);
-  await hands.click("sync2");
-  await Bun.sleep(500);
+  await hands.hover("sync2");
+  await hands.tap(900); // a short tap matches the tempo once, holding locks it and lights the button
+  await Bun.sleep(300);
+  const { sync_enabled } = (await mixxx.state()).decks[1];
   await hands.hover("play2");
   await at(PLAN.deck2In - 0.12);
   await hands.tap();
@@ -145,7 +147,7 @@ try {
   await hands.caption("SYNC off, and the tempo fader brings deck 2 back to its own speed");
   await hands.click("sync2");
   // The fader takes over once it passes the tempo that SYNC had set.
-  await hands.drag("tempo2", 0.05, 1.2);
+  await hands.drag("tempo2", 0.95, 1.2);
   await hands.drag("tempo2", 0.5, 6);
   await hands.caption(`Deck 2 at ${bpm((await mixxx.state()).decks[1].bpm)} BPM. One scratch…`);
   await Bun.sleep(2500);
@@ -166,6 +168,7 @@ try {
     console.log(`${ok ? "ok  " : "FAIL"} ${what}`);
     if (!ok) process.exitCode = 1;
   };
+  check("SYNC was locked, then let go", sync_enabled === 1 && last.decks[1].sync_enabled === 0);
   check("both decks played together", both.length > 40);
   check("at the same tempo", both.every((s) => Math.abs(s.decks[0].bpm - s.decks[1].bpm) < 0.1));
   check("the crossfader went all the way", last.crossfader > 0.99);

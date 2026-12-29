@@ -24,7 +24,7 @@ export interface KnobSpec {
   kind: "knob" | "vertical" | "horizontal";
   x: number;
   y: number;
-  /** Knob radius, or half the fader's travel. */
+  /** Knob radius, or half the fader's travel. The top of a vertical fader is its maximum. */
   r: number;
   label: string;
 }

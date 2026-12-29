@@ -79,7 +79,7 @@ export class Hands {
     const spec = KNOB_SPECS.find((s) => s.id === id)!;
     const now = await this.page.locator(`[data-id="${id}"]`).getAttribute("aria-valuenow");
     const value = Number(now) / MAX_VALUE;
-    const travel = spec.kind === "knob" ? -220 : 2 * spec.r;
+    const travel = spec.kind === "knob" ? -220 : spec.kind === "vertical" ? -2 * spec.r : 2 * spec.r;
     const offset = spec.kind === "knob" ? 0 : (value - 0.5) * travel;
     const horizontal = spec.kind === "horizontal";
     const from = horizontal ? [spec.x + offset, spec.y] : [spec.x, spec.y + offset];

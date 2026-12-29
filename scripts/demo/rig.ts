@@ -33,7 +33,7 @@ export interface DeckState {
 }
 export interface MixxxState {
   crossfader: number;
-  decks: [DeckState, DeckState];
+  decks: [DeckState, DeckState, ...DeckState[]];
 }
 
 async function request(path: string, body?: unknown): Promise<any> {
@@ -125,6 +125,12 @@ export async function startRig(options: { mixxxRoot: string; workDir: string }) 
 ResizableSkin LateNight
 Scheme PaleMoon
 StartInFullscreen 0
+hide_menubar 1
+show_menubar_hint 0
+
+[Skin]
+show_microphones 0
+show_samplers 0
 
 [Controller]
 ${device} 1
@@ -144,15 +150,11 @@ RescanOnStartup 0
       join(mixxxRoot, "build/mixxx"), "--resource-path", join(mixxxRoot, "res"),
       "--settings-path", profile, "--remote-control-port", new URL(REMOTE).port, "--controller-debug",
     ]);
-    // Answers of the first-run dialogs (music folder, and the like)
+    // A new profile is asked for a music folder. It does without.
     const dismiss = setInterval(() => {
-      void run(["xdotool", "search", "--name", "Choose music library|Welcome|Mixxx - |Error|Warning"])
-        .then((ids) => Promise.all(ids.trim().split("\n").map(async (id) => {
-          const title = await run(["xdotool", "getwindowname", id]);
-          console.log(`window: ${title.trim()}`);
-        })))
-        .catch(() => {});
-    }, 5000);
+      void run(["xdotool", "search", "--name", "Choose music library", "windowactivate", "--sync", "key", "Escape"])
+        .catch(() => {}); // no such window
+    }, 1000);
     cleanups.push(() => clearInterval(dismiss));
 
     const browser = await chromium.launchPersistentContext(join(workDir, "browser"), {

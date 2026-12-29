@@ -42,8 +42,7 @@ test("every knob and fader follows a drag, and centres on double-click", async (
   for (const { id, kind, x, y } of KNOB_SPECS) {
     await control(page, id).dblclick();
     await expect.poll(async () => (await state(page)).knobs[id], id).toBe(CENTER);
-    // Towards the maximum: faders right and down, knobs up
-    const to: [number, number] = kind === "horizontal" ? [x + 60, y] : [x, y + (kind === "vertical" ? 60 : -60)];
+    const to: [number, number] = kind === "horizontal" ? [x + 60, y] : [x, y - 60];
     await drag(page, [x, y], to);
     await expect.poll(async () => (await state(page)).knobs[id], id).toBeGreaterThan(CENTER + 1000);
     await control(page, id).dblclick();
