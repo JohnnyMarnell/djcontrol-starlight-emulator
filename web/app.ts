@@ -252,6 +252,7 @@ function drawKnob(spec: KnobSpec): void {
   const travel = spec.kind === "knob" ? 220 : 2 * r;
   group.addEventListener("pointerdown", (event) => {
     if (event.button !== 0 || !state) return;
+    event.preventDefault(); // no focus, or the arrow keys would stop moving the crossfader
     group.setPointerCapture(event.pointerId);
     drag = { pointer: event.pointerId, from: along(event), value: state.knobs[spec.id] };
   });

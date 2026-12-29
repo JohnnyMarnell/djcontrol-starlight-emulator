@@ -99,6 +99,16 @@ test("a focused knob takes the arrow keys for itself", async ({ page }) => {
   expect((await state(page)).knobs.crossfader).toBe(crossfader);
 });
 
+test("dragging a knob leaves the arrow keys to the crossfader", async ({ page }) => {
+  await control(page, "crossfader").dblclick();
+  const { x, y } = KNOB_SPECS.find((spec) => spec.id === "volume1")!;
+  await drag(page, [x, y], [x, y + 20]);
+  const { volume1 } = (await state(page)).knobs;
+  await page.keyboard.press("ArrowRight");
+  await expect.poll(async () => (await state(page)).knobs.crossfader).toBeGreaterThan(CENTER);
+  expect((await state(page)).knobs.volume1).toBe(volume1);
+});
+
 test("right-click latches SHIFT, and the shifted bank blinks", async ({ page }) => {
   await control(page, "shift").click({ button: "right" });
   await expect.poll(async () => (await state(page)).pressed).toEqual(["shift"]);

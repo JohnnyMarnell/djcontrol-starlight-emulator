@@ -66,4 +66,18 @@ bun run test:midi    # the real MIDI port, needs ALSA or CoreMIDI
 `bunx playwright install chromium` fetches the browser if you have none. CI runs the first two on
 each push. The macOS job only runs when started by hand (`gh workflow run test -f macos=true`).
 
+## Next steps
+
+- [ ] **Stems.** Mixxx 2.6 plays NI stem files (`.stem.mp4`), with a volume and a mute per stem. Record a
+      transition that uses them, say the drums of one song under the vocals of the other. The Starlight
+      mapping has no stem controls yet, so this needs a pad bank for them, and stem files to play.
+- [x] **How does Mixxx find the BPM, and does it announce beats?** Answered in
+      [analysis-and-beats.md](https://github.com/JohnnyMarnell/mixxx/blob/main/docs/fork/analysis-and-beats.md).
+      In short: it analyses files, in a batch or on load, and never live sound. BPM and beats are then
+      controls inside Mixxx, which scripts can subscribe to, but nothing is sent to other programs.
+- [ ] **BPM and beat events, as a proof of concept.** Add `GET /events` to the fork's remote control, which
+      pushes `bpm` and `beat_active` changes, and flash something on the beat. Send the expected time
+      of the beat along, because Mixxx raises `beat_active` before the sound is heard.
+- [ ] **Compare with a real Starlight**, starting with the guesses listed in [docs/midi.md](docs/midi.md).
+
 This is an unofficial project, not connected to Hercules.
