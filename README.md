@@ -80,4 +80,8 @@ each push. The macOS job only runs when started by hand (`gh workflow run test -
       of the beat along, because Mixxx raises `beat_active` before the sound is heard.
 - [ ] **Compare with a real Starlight**, starting with the guesses listed in [docs/midi.md](docs/midi.md).
 
+- [ ] **The bigger picture**, in [docs/vision.md](docs/vision.md): a backpack setup that a DJ used to Pioneer
+      and Rekordbox can walk up to, and an instrument for playing a *live* stereo mix, with loops, filters and
+      stems a few seconds behind the band or the playlist.
+
 This is an unofficial project, not connected to Hercules.
