@@ -1,0 +1,20 @@
+{
+  "name": "djcontrol-starlight-emulator",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "starlight-emulator": "src/main.ts" },
+  "scripts": {
+    "start": "bun src/main.ts",
+    "test": "bun test test/unit",
+    "test:e2e": "playwright test",
+    "test:midi": "bun test --preload ./test/midi/preload.ts test/midi",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": { "@julusian/midi": "3.9.0" },
+  "devDependencies": {
+    "@playwright/test": "1.63.0",
+    "@types/bun": "latest",
+    "typescript": "^5.9.0"
+  }
+}

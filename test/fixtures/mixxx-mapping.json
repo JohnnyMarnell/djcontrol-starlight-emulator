@@ -1,0 +1,701 @@
+{
+ "inputs": [
+  {
+   "status": 144,
+   "midino": 3,
+   "target": "[Master],DJCStarlight.shiftButton"
+  },
+  {
+   "status": 145,
+   "midino": 7,
+   "target": "[Channel1],play"
+  },
+  {
+   "status": 145,
+   "midino": 6,
+   "target": "[Channel1],cue_default"
+  },
+  {
+   "status": 145,
+   "midino": 5,
+   "target": "[Channel1],sync_enabled"
+  },
+  {
+   "status": 145,
+   "midino": 12,
+   "target": "[Channel1],pfl"
+  },
+  {
+   "status": 145,
+   "midino": 3,
+   "target": "[Master],DJCStarlight.vinylButton"
+  },
+  {
+   "status": 145,
+   "midino": 8,
+   "target": "[Channel1],DJCStarlight.wheelTouch"
+  },
+  {
+   "status": 146,
+   "midino": 7,
+   "target": "[Channel2],play"
+  },
+  {
+   "status": 146,
+   "midino": 6,
+   "target": "[Channel2],cue_default"
+  },
+  {
+   "status": 146,
+   "midino": 5,
+   "target": "[Channel2],sync_enabled"
+  },
+  {
+   "status": 146,
+   "midino": 12,
+   "target": "[Channel2],pfl"
+  },
+  {
+   "status": 146,
+   "midino": 8,
+   "target": "[Channel2],DJCStarlight.wheelTouch"
+  },
+  {
+   "status": 148,
+   "midino": 7,
+   "target": "[Channel1],play_stutter"
+  },
+  {
+   "status": 148,
+   "midino": 6,
+   "target": "[Channel1],start"
+  },
+  {
+   "status": 148,
+   "midino": 5,
+   "target": "[Channel1],sync_leader"
+  },
+  {
+   "status": 148,
+   "midino": 12,
+   "target": "[Master],DJCStarlight.cueMaster"
+  },
+  {
+   "status": 148,
+   "midino": 8,
+   "target": "[Channel1],DJCStarlight.wheelTouchShift"
+  },
+  {
+   "status": 149,
+   "midino": 7,
+   "target": "[Channel2],play_stutter"
+  },
+  {
+   "status": 149,
+   "midino": 6,
+   "target": "[Channel2],start"
+  },
+  {
+   "status": 149,
+   "midino": 5,
+   "target": "[Channel2],sync_leader"
+  },
+  {
+   "status": 149,
+   "midino": 12,
+   "target": "[Master],DJCStarlight.cueMix"
+  },
+  {
+   "status": 149,
+   "midino": 8,
+   "target": "[Channel2],DJCStarlight.wheelTouchShift"
+  },
+  {
+   "status": 150,
+   "midino": 0,
+   "target": "[Channel1],hotcue_1_activate"
+  },
+  {
+   "status": 150,
+   "midino": 1,
+   "target": "[Channel1],hotcue_2_activate"
+  },
+  {
+   "status": 150,
+   "midino": 2,
+   "target": "[Channel1],hotcue_3_activate"
+  },
+  {
+   "status": 150,
+   "midino": 3,
+   "target": "[Channel1],hotcue_4_activate"
+  },
+  {
+   "status": 150,
+   "midino": 8,
+   "target": "[Channel1],hotcue_1_clear"
+  },
+  {
+   "status": 150,
+   "midino": 9,
+   "target": "[Channel1],hotcue_2_clear"
+  },
+  {
+   "status": 150,
+   "midino": 10,
+   "target": "[Channel1],hotcue_3_clear"
+  },
+  {
+   "status": 150,
+   "midino": 11,
+   "target": "[Channel1],hotcue_4_clear"
+  },
+  {
+   "status": 150,
+   "midino": 16,
+   "target": "[Channel1],beatloop_1_toggle"
+  },
+  {
+   "status": 150,
+   "midino": 17,
+   "target": "[Channel1],beatloop_2_toggle"
+  },
+  {
+   "status": 150,
+   "midino": 18,
+   "target": "[Channel1],beatloop_4_toggle"
+  },
+  {
+   "status": 150,
+   "midino": 19,
+   "target": "[Channel1],beatloop_8_toggle"
+  },
+  {
+   "status": 180,
+   "midino": 1,
+   "target": "[EffectRack1_EffectUnit1],super1"
+  },
+  {
+   "status": 180,
+   "midino": 2,
+   "target": "[EffectRack1_EffectUnit1],super1"
+  },
+  {
+   "status": 150,
+   "midino": 32,
+   "target": "[EffectRack1_EffectUnit1_Effect1],enabled"
+  },
+  {
+   "status": 150,
+   "midino": 33,
+   "target": "[EffectRack1_EffectUnit1_Effect2],enabled"
+  },
+  {
+   "status": 150,
+   "midino": 34,
+   "target": "[EffectRack1_EffectUnit1_Effect3],enabled"
+  },
+  {
+   "status": 150,
+   "midino": 35,
+   "target": "[EffectRack1_EffectUnit1],group_[Channel1]_enable"
+  },
+  {
+   "status": 150,
+   "midino": 40,
+   "target": "[EffectRack1_EffectUnit1_Effect1],effect_selector"
+  },
+  {
+   "status": 150,
+   "midino": 41,
+   "target": "[EffectRack1_EffectUnit1_Effect2],effect_selector"
+  },
+  {
+   "status": 150,
+   "midino": 42,
+   "target": "[EffectRack1_EffectUnit1_Effect3],effect_selector"
+  },
+  {
+   "status": 150,
+   "midino": 48,
+   "target": "[Sampler1],cue_gotoandplay"
+  },
+  {
+   "status": 150,
+   "midino": 49,
+   "target": "[Sampler2],cue_gotoandplay"
+  },
+  {
+   "status": 150,
+   "midino": 50,
+   "target": "[Sampler3],cue_gotoandplay"
+  },
+  {
+   "status": 150,
+   "midino": 51,
+   "target": "[Sampler4],cue_gotoandplay"
+  },
+  {
+   "status": 151,
+   "midino": 0,
+   "target": "[Channel2],hotcue_1_activate"
+  },
+  {
+   "status": 151,
+   "midino": 1,
+   "target": "[Channel2],hotcue_2_activate"
+  },
+  {
+   "status": 151,
+   "midino": 2,
+   "target": "[Channel2],hotcue_3_activate"
+  },
+  {
+   "status": 151,
+   "midino": 3,
+   "target": "[Channel2],hotcue_4_activate"
+  },
+  {
+   "status": 151,
+   "midino": 8,
+   "target": "[Channel2],hotcue_1_clear"
+  },
+  {
+   "status": 151,
+   "midino": 9,
+   "target": "[Channel2],hotcue_2_clear"
+  },
+  {
+   "status": 151,
+   "midino": 10,
+   "target": "[Channel2],hotcue_3_clear"
+  },
+  {
+   "status": 151,
+   "midino": 11,
+   "target": "[Channel2],hotcue_4_clear"
+  },
+  {
+   "status": 151,
+   "midino": 16,
+   "target": "[Channel2],beatloop_1_toggle"
+  },
+  {
+   "status": 151,
+   "midino": 17,
+   "target": "[Channel2],beatloop_2_toggle"
+  },
+  {
+   "status": 151,
+   "midino": 18,
+   "target": "[Channel2],beatloop_4_toggle"
+  },
+  {
+   "status": 151,
+   "midino": 19,
+   "target": "[Channel2],beatloop_8_toggle"
+  },
+  {
+   "status": 181,
+   "midino": 1,
+   "target": "[EffectRack1_EffectUnit2],super1"
+  },
+  {
+   "status": 181,
+   "midino": 2,
+   "target": "[EffectRack1_EffectUnit2],super1"
+  },
+  {
+   "status": 151,
+   "midino": 32,
+   "target": "[EffectRack1_EffectUnit2_Effect1],enabled"
+  },
+  {
+   "status": 151,
+   "midino": 33,
+   "target": "[EffectRack1_EffectUnit2_Effect2],enabled"
+  },
+  {
+   "status": 151,
+   "midino": 34,
+   "target": "[EffectRack1_EffectUnit2_Effect3],enabled"
+  },
+  {
+   "status": 151,
+   "midino": 35,
+   "target": "[EffectRack1_EffectUnit2],group_[Channel2]_enable"
+  },
+  {
+   "status": 151,
+   "midino": 40,
+   "target": "[EffectRack1_EffectUnit2_Effect1],effect_selector"
+  },
+  {
+   "status": 151,
+   "midino": 41,
+   "target": "[EffectRack1_EffectUnit2_Effect2],effect_selector"
+  },
+  {
+   "status": 151,
+   "midino": 42,
+   "target": "[EffectRack1_EffectUnit2_Effect3],effect_selector"
+  },
+  {
+   "status": 151,
+   "midino": 48,
+   "target": "[Sampler5],cue_gotoandplay"
+  },
+  {
+   "status": 151,
+   "midino": 49,
+   "target": "[Sampler6],cue_gotoandplay"
+  },
+  {
+   "status": 151,
+   "midino": 50,
+   "target": "[Sampler7],cue_gotoandplay"
+  },
+  {
+   "status": 151,
+   "midino": 51,
+   "target": "[Sampler8],cue_gotoandplay"
+  },
+  {
+   "status": 176,
+   "midino": 0,
+   "target": "[Master],crossfader"
+  },
+  {
+   "status": 177,
+   "midino": 0,
+   "target": "[Channel1],volume"
+  },
+  {
+   "status": 177,
+   "midino": 2,
+   "target": "[EqualizerRack1_[Channel1]_Effect1],parameter1"
+  },
+  {
+   "status": 177,
+   "midino": 1,
+   "target": "[QuickEffectRack1_[Channel1]],super1"
+  },
+  {
+   "status": 177,
+   "midino": 8,
+   "target": "[Channel1],rate"
+  },
+  {
+   "status": 177,
+   "midino": 40,
+   "target": "[Channel1],rate"
+  },
+  {
+   "status": 177,
+   "midino": 10,
+   "target": "[Channel1],DJCStarlight.scratchWheel"
+  },
+  {
+   "status": 180,
+   "midino": 10,
+   "target": "[Channel1],DJCStarlight.scratchWheelShift"
+  },
+  {
+   "status": 177,
+   "midino": 9,
+   "target": "[Channel1],DJCStarlight.bendWheel"
+  },
+  {
+   "status": 178,
+   "midino": 0,
+   "target": "[Channel2],volume"
+  },
+  {
+   "status": 178,
+   "midino": 2,
+   "target": "[EqualizerRack1_[Channel2]_Effect1],parameter1"
+  },
+  {
+   "status": 178,
+   "midino": 1,
+   "target": "[QuickEffectRack1_[Channel2]],super1"
+  },
+  {
+   "status": 178,
+   "midino": 8,
+   "target": "[Channel2],rate"
+  },
+  {
+   "status": 178,
+   "midino": 40,
+   "target": "[Channel2],rate"
+  },
+  {
+   "status": 178,
+   "midino": 10,
+   "target": "[Channel2],DJCStarlight.scratchWheel"
+  },
+  {
+   "status": 181,
+   "midino": 10,
+   "target": "[Channel1],DJCStarlight.scratchWheelShift"
+  },
+  {
+   "status": 178,
+   "midino": 9,
+   "target": "[Channel2],DJCStarlight.bendWheel"
+  }
+ ],
+ "outputs": [
+  {
+   "status": 145,
+   "midino": 7,
+   "target": "[Channel1],play_indicator"
+  },
+  {
+   "status": 145,
+   "midino": 6,
+   "target": "[Channel1],cue_indicator"
+  },
+  {
+   "status": 145,
+   "midino": 5,
+   "target": "[Channel1],sync_enabled"
+  },
+  {
+   "status": 147,
+   "midino": 5,
+   "target": "[Channel1],sync_leader"
+  },
+  {
+   "status": 146,
+   "midino": 7,
+   "target": "[Channel2],play_indicator"
+  },
+  {
+   "status": 146,
+   "midino": 6,
+   "target": "[Channel2],cue_indicator"
+  },
+  {
+   "status": 146,
+   "midino": 5,
+   "target": "[Channel2],sync_enabled"
+  },
+  {
+   "status": 148,
+   "midino": 5,
+   "target": "[Channel2],sync_leader"
+  },
+  {
+   "status": 145,
+   "midino": 12,
+   "target": "[Channel1],pfl"
+  },
+  {
+   "status": 146,
+   "midino": 12,
+   "target": "[Channel2],pfl"
+  },
+  {
+   "status": 150,
+   "midino": 0,
+   "target": "[Channel1],hotcue_1_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 1,
+   "target": "[Channel1],hotcue_2_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 2,
+   "target": "[Channel1],hotcue_3_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 3,
+   "target": "[Channel1],hotcue_4_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 0,
+   "target": "[Channel2],hotcue_1_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 1,
+   "target": "[Channel2],hotcue_2_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 2,
+   "target": "[Channel2],hotcue_3_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 3,
+   "target": "[Channel2],hotcue_4_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 8,
+   "target": "[Channel1],hotcue_1_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 9,
+   "target": "[Channel1],hotcue_2_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 10,
+   "target": "[Channel1],hotcue_3_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 11,
+   "target": "[Channel1],hotcue_4_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 8,
+   "target": "[Channel2],hotcue_1_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 9,
+   "target": "[Channel2],hotcue_2_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 10,
+   "target": "[Channel2],hotcue_3_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 11,
+   "target": "[Channel2],hotcue_4_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 16,
+   "target": "[Channel1],beatloop_1_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 17,
+   "target": "[Channel1],beatloop_2_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 18,
+   "target": "[Channel1],beatloop_4_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 19,
+   "target": "[Channel1],beatloop_8_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 16,
+   "target": "[Channel2],beatloop_1_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 17,
+   "target": "[Channel2],beatloop_2_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 18,
+   "target": "[Channel2],beatloop_4_enabled"
+  },
+  {
+   "status": 151,
+   "midino": 19,
+   "target": "[Channel2],beatloop_8_enabled"
+  },
+  {
+   "status": 150,
+   "midino": 32,
+   "target": "[EffectRack1_EffectUnit1_Effect1],enabled"
+  },
+  {
+   "status": 150,
+   "midino": 33,
+   "target": "[EffectRack1_EffectUnit1_Effect2],enabled"
+  },
+  {
+   "status": 150,
+   "midino": 34,
+   "target": "[EffectRack1_EffectUnit1_Effect3],enabled"
+  },
+  {
+   "status": 150,
+   "midino": 35,
+   "target": "[EffectRack1_EffectUnit1],group_[Channel1]_enable"
+  },
+  {
+   "status": 151,
+   "midino": 32,
+   "target": "[EffectRack1_EffectUnit2_Effect1],enabled"
+  },
+  {
+   "status": 151,
+   "midino": 33,
+   "target": "[EffectRack1_EffectUnit2_Effect2],enabled"
+  },
+  {
+   "status": 151,
+   "midino": 34,
+   "target": "[EffectRack1_EffectUnit2_Effect3],enabled"
+  },
+  {
+   "status": 151,
+   "midino": 35,
+   "target": "[EffectRack1_EffectUnit2],group_[Channel2]_enable"
+  },
+  {
+   "status": 150,
+   "midino": 48,
+   "target": "[Sampler1],play_indicator"
+  },
+  {
+   "status": 150,
+   "midino": 49,
+   "target": "[Sampler2],play_indicator"
+  },
+  {
+   "status": 150,
+   "midino": 50,
+   "target": "[Sampler3],play_indicator"
+  },
+  {
+   "status": 150,
+   "midino": 51,
+   "target": "[Sampler4],play_indicator"
+  },
+  {
+   "status": 151,
+   "midino": 48,
+   "target": "[Sampler5],play_indicator"
+  },
+  {
+   "status": 151,
+   "midino": 49,
+   "target": "[Sampler6],play_indicator"
+  },
+  {
+   "status": 151,
+   "midino": 50,
+   "target": "[Sampler7],play_indicator"
+  },
+  {
+   "status": 151,
+   "midino": 51,
+   "target": "[Sampler8],play_indicator"
+  }
+ ]
+}
