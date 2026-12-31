@@ -5,6 +5,37 @@
 - **Published:** 2025-12-09 (duration 9:02)
 - **Method:** 720p video, every second of 0:00-9:01 read by eye from timestamped contact sheets; caption start/end times refined by colour detection on all 30 fps frames; LED state measured per frame on the overhead-camera inset and checked by eye at 1 fps.
 
+## Playlist
+
+Four songs in nine minutes. "Heard from" is when the crossfader starts to let a song in, "alone from" when
+it has gone all the way over. Read from Mixxx's own deck displays and crossfader, to about a second.
+
+| # | Heard from | Alone from | Song | Deck | Own BPM | Played at |
+|---|---|---|---|---|---|---|
+| 1 | [0:02](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=2s) | [0:02](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=2s) | Cazztek, "The Power" (Original Mix) | 1 | 124 | 124.0 |
+| 2 | [1:26](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=86s) | [2:06](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=126s) | Stardust, "Music Sounds Better With You" (Tony Romera Rework) | 2 | 125 | 124.0 |
+| 3 | [4:17](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=257s) | [4:56](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=296s) | Doechii, "Nissan Altima" (Ralph Session NYC Boot Tapes Mix) | 1 | 125 | 124.0 |
+| 4 | [7:26](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=446s) | [7:54](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=474s) | Bobby Brown, "My Prerogative" (DJ Kue Remix) | 2 | 125 | 124.6, then 125.0 from about 8:00 |
+
+The last one plays until the picture fades out at about 8:58. Titles follow Mixxx, which differs a little
+from the captions, see the end of the next section.
+
+### The three transitions
+
+All go the same way: start the new song silently, bring the crossfader to the middle over 6 to 10 seconds,
+play both, swap the bass, then move the crossfader the rest of the way in a second or two.
+
+| | 1 to 2 | 2 to 3 | 3 to 4 |
+|---|---|---|---|
+| New song started, from its beginning | [1:19](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=79s) | [4:09](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=249s) | [7:23](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=443s) |
+| Crossfader to the middle | [1:26](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=86s) - 1:35 | [4:17](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=257s) - 4:24 | [7:26](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=446s) - 7:36 |
+| Bass swapped | [1:49](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=109s) | [4:40](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=280s) - 4:44 | [7:49](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=469s) |
+| Crossfader all the way over | [2:04](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=124s) - 2:06 | [4:54](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=294s) - 4:56 | [7:52](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=472s) - 7:54 |
+| Old song stopped | [2:17](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=137s) | [5:37](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=337s) | [8:03](https://www.youtube.com/watch?v=YbTSyA_hlUU&t=483s) |
+
+Before each of these he also tries the new song in the headphones, more than once for songs 3 and 4.
+He matches the tempo by hand with the fader: the SYNC buttons are never lit.
+
 ## On-screen text
 
 Line breaks are shown as in the video. **Y** = yellow narration box (lower left), **T** = teal track-title box (right). Times include the fade, accurate to about 0.3 s. Nothing in the captions was unreadable. A spinning "mcb" logo sits lower left throughout. Mixxx's own interface text is not transcribed.

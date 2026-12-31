@@ -60,7 +60,7 @@ banks, blinking modes, the BASS/FILTER switch) is in one tested place.
 | [docs/midi.md](docs/midi.md) | Every message in both directions, where it is known from and **what is still a guess** |
 | [docs/layout.md](docs/layout.md) | The panel, control by control |
 | [docs/reference](docs/reference/README.md) | Hercules' manuals and photos |
-| [docs/video-text.md](docs/video-text.md) | Captions and light behaviour from a video of the unit with Mixxx on a Raspberry Pi |
+| [docs/video-text.md](docs/video-text.md) | Playlist, captions and light behaviour from a video of the unit with Mixxx on a Raspberry Pi |
 
 ## Mixing by script
 
